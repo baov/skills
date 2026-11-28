@@ -23,7 +23,7 @@
     {
       "name": "critique-loop",
       "source": "./plugins/critique-loop",
-      "description": "Challenges and critiques a deliverable in an autonomous critique-and-fix loop with de Bono's thinking hats, 10 iterations by default (configurable), stopping early when nothing important is left."
+      "description": "Challenges and critiques a deliverable in an autonomous critique-and-fix loop with de Bono's thinking hats, verified on evidence at every pass, 10 iterations by default (configurable), stopping early when nothing important is left."
     }
   ]
 }
