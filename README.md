@@ -11,6 +11,20 @@ A collection of Claude Code skills by baov. Each skill is a separate plugin, so 
 | [mcq](plugins/mcq/skills/mcq/SKILL.md) | Clarifies a request with you through multiple-choice questions (MCQ) before doing the work: one question at a time until the subject is clear, with a recommended option and an "Other" escape hatch. |
 | [critique-loop](plugins/critique-loop/skills/critique-loop/SKILL.md) | Challenges and critiques a deliverable in a loop, with no pause between iterations: each pass takes one of de Bono's thinking hats, checks its findings against real evidence, fixes what it finds and keeps the best version. Anything meant for other people is drafted, never sent. 10 iterations by default ("iterate 5 times" to change it), with an early stop when nothing important is left. |
 
+## Custom instructions
+
+Unlike skills, these apply to every answer. Paste them into your assistant's always-on instructions.
+
+| File | What it does |
+|---|---|
+| [advisor](instructions/advisor.md) | Honest advisor: flaws first, no filler praise, flagged uncertainty, holds its position. For an on-demand, harsher version, see `ruthless-mentor`. |
+
+Where to paste them:
+- **Claude Code**: `~/.claude/CLAUDE.md` (all projects) or `CLAUDE.md` at a repo root.
+- **Claude.ai**: Settings → Profile → personal preferences.
+- **ChatGPT**: Settings → Personalization → Custom instructions.
+- **Cursor**: Settings → Rules → User rules.
+
 ## Install
 
 ### As a Claude Code plugin
