@@ -28,7 +28,7 @@
     {
       "name": "challenge",
       "source": "./plugins/challenge",
-      "description": "Fast verified critique loop, triggered by /challenge: one claim tested against real evidence per pass, fixed in place, early stop when a pass changes nothing. Lighter than critique-loop."
+      "description": "Fast verified critique loop, triggered by /challenge: one claim tested against real evidence per pass, fixed in place, early stop after two consecutive clean passes. Lighter than critique-loop."
     }
   ]
 }
