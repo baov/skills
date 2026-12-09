@@ -1,0 +1,8 @@
+{
+  "name": "challenge",
+  "description": "Fast verified critique loop: one claim tested against real evidence per pass, fixed in place, early stop when a pass changes nothing.",
+  "version": "0.1.0",
+  "author": { "name": "baov" },
+  "repository": "https://github.com/baov/skills",
+  "license": "MIT"
+}

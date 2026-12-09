@@ -24,6 +24,11 @@
       "name": "critique-loop",
       "source": "./plugins/critique-loop",
       "description": "Challenges and critiques a deliverable in an autonomous critique-and-fix loop with de Bono's thinking hats, verified on evidence at every pass, 10 iterations by default (configurable), stopping early when nothing important is left."
+    },
+    {
+      "name": "challenge",
+      "source": "./plugins/challenge",
+      "description": "Fast verified critique loop, triggered by /challenge: one claim tested against real evidence per pass, fixed in place, early stop when a pass changes nothing. Lighter than critique-loop."
     }
   ]
 }

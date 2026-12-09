@@ -10,6 +10,7 @@ A collection of Claude Code skills by baov. Each skill is a separate plugin, so 
 | [ruthless-mentor](plugins/ruthless-mentor/skills/ruthless-mentor/SKILL.md) | A ruthless mentor that sugarcoats nothing. It challenges your assumptions, points out your blind spots and tells you bluntly, and exactly why, when an idea or reasoning is weak, until it holds up. |
 | [mcq](plugins/mcq/skills/mcq/SKILL.md) | Clarifies a request with you through multiple-choice questions (MCQ) before doing the work: one question at a time until the subject is clear, with a recommended option and an "Other" escape hatch. |
 | [critique-loop](plugins/critique-loop/skills/critique-loop/SKILL.md) | Challenges and critiques a deliverable in a loop, with no pause between iterations: each pass takes one of de Bono's thinking hats, checks its findings against real evidence, fixes what it finds and keeps the best version. Anything meant for other people is drafted, never sent. 10 iterations by default ("iterate 5 times" to change it), with an early stop when nothing important is left. |
+| [challenge](plugins/challenge/skills/challenge/SKILL.md) | The fast version of critique-loop, triggered only by `/challenge [target] [N]`: each pass tests one claim against real evidence (files, counts, sources), fixes it in place, and the loop stops as soon as a pass finds nothing wrong. No thinking hats, no critic subagent. |
 
 ## Custom instructions
 
@@ -35,6 +36,7 @@ Where to paste them:
 /plugin install ruthless-mentor@baov-skills
 /plugin install mcq@baov-skills
 /plugin install critique-loop@baov-skills
+/plugin install challenge@baov-skills
 ```
 
 ### Manual skill install
