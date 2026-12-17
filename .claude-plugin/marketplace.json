@@ -29,6 +29,11 @@
       "name": "challenge",
       "source": "./plugins/challenge",
       "description": "Fast verified critique loop, triggered by /challenge: one claim tested against real evidence per pass, fixed in place, early stop after two consecutive clean passes. Lighter than critique-loop."
+    },
+    {
+      "name": "perf-audit",
+      "source": "./plugins/perf-audit",
+      "description": "Diagnostic performance audit, triggered by /perf-audit: reproducible baseline, profiler evidence of the real bottleneck, a falsifiable hypothesis above the noise, then a wait for approval before any code change."
     }
   ]
 }

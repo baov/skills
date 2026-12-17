@@ -1,0 +1,8 @@
+{
+  "name": "perf-audit",
+  "description": "Diagnostic performance audit: reproducible baseline, profiler evidence, a falsifiable hypothesis, then a wait for approval before any code change.",
+  "version": "0.1.0",
+  "author": { "name": "baov" },
+  "repository": "https://github.com/baov/skills",
+  "license": "MIT"
+}
